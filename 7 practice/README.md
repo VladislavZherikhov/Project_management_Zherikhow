@@ -1,6 +1,6 @@
 # Practice 7 — Document photo quality and type classification
 
-![Скриншот](SCREENSHOT.png)
+![Скриншот](screenshot1.png)
 
 [@project_zh_bot](https://t.me/project_zh_bot) accepts a document photo or file and returns a JSON decision. The service checks image quality first and identifies the document as an INN certificate, passport, or SNILS card only when the photo passes the quality check.
 
